@@ -61,7 +61,7 @@ button {
   border-radius: 10px;
   padding: 10px 12px;
   color: #000000;
-  background: linear-gradient(135deg, #bbc9c0, #16a34a);
+  background: linear-gradient(135deg, #bbc9c0, #0f7033);
   transition: transform 0.1s ease, opacity 0.2s ease, background 0.3s ease;
 }
 
